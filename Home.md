@@ -3,12 +3,12 @@
     <li>
       <h2>Install needed packages</h2>
         <pre>
-yum -y install net-snmp net-snmp-utils
-yum -y install mysql
-yum -y install epel-release
-yum -y install -y python-pip
-pip install sqlalchemy
-pip install pymysql</pre>
+$ yum -y install net-snmp net-snmp-utils
+$ yum -y install mysql
+$ yum -y install epel-release
+$ yum -y install -y python-pip
+$ pip install sqlalchemy
+$ pip install pymysql</pre>
     </li>
     <li>
       <h2>Configure mySQL</h2>
