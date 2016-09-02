@@ -19,15 +19,15 @@ pip install pymysql</pre>
       </li>
       <li>
       <h3>Create database</h3>
-      <pre>create database traps;</pre>
+      <pre>MariaDB [(none)]> create database traps;</pre>
       </li>
       <li>
       <h3>Create user</h3>
       <pre>
-CREATE USER 'flap'@'localhost' IDENTIFIED BY 'flapmyport';
-GRANT ALL PRIVILEGES ON * . traps TO 'flap'@'localhost';
-GRANT ALL PRIVILEGES ON `traps`.* TO `flap`@`localhost`;
-FLUSH PRIVILEGES;</pre>
+MariaDB [(none)]> CREATE USER 'flap'@'localhost' IDENTIFIED BY 'flapmyport';
+MariaDB [(none)]> GRANT ALL PRIVILEGES ON * . traps TO 'flap'@'localhost';
+MariaDB [(none)]> GRANT ALL PRIVILEGES ON `traps`.* TO `flap`@`localhost`;
+MariaDB [(none)]> FLUSH PRIVILEGES;</pre>
       </li>
     </ul>
     </li>
@@ -46,7 +46,7 @@ traphandle default /usr/local/src/trapharvester/trap_handler.py</pre>
         <li>
         <h3>And start <b>snmtrapd</b></h3>
           <pre>
-sudo snmptrapd -fnLo &</pre>
+$ sudo snmptrapd -fnLo &</pre>
         </li>
         </ul>
     </li>
@@ -56,14 +56,14 @@ sudo snmptrapd -fnLo &</pre>
       <li>
         <h3>Clone this repo to <b>/usr/local/src/trapharvester/</b></h3>
           <pre>
-cd /usr/local/src
-git clone http://github.com/Pavel-Polyakov/trapharvester.git
-cd trapharvester</pre>
+$ cd /usr/local/src
+$ git clone http://github.com/Pavel-Polyakov/trapharvester.git
+$ cd trapharvester</pre>
        </li>
        <li>
         <h3>Rename <b>config_default.py</b> to <b>config.py</b></h3>
           <pre>
-mv config_default.py config.py</pre>
+$ mv config_default.py config.py</pre>
         </li>
         <li>
 <h3>Edit <b>config.py</b> with your favorite text editor</h3>
@@ -75,11 +75,12 @@ Configure it for your mysql database.
 <li><b>your_server</b>: instead 'localhost'</li>
 <li><b>your_database</b>: instead 'traps'</li>
 </ul>
-<h5>If you have configured the database as I described above that there is nothing needed to change</h5>
+> If you have configured the database as I described above that there is nothing needed to change
 
 <pre>
 DB_URL = 'mysql+pymysql://flap:flapmyport@localhost/traps'
 </pre>
+
 </li>
 <li>
 Change <b>from</b> and <b>to</b> mail-adresses
