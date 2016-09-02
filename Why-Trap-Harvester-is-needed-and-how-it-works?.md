@@ -20,7 +20,7 @@ The Trap Harvester is also trap-receiver system. But notifications in it sent by
 <li>Firstly, when it receive the trap — it parse it and add to the DataBase storage.</li>
 <li>In the same time it add trap to the notification Queue and start the Threshold timer (by default it's 30 second).</li> 
 <li>When timer is over the system check — is the trap last from this host?</li>
-<li>If it's true — trap harvester grab all last traps from the host, analysis it and send combined message.</li>
+<li>If it's true — trap harvester grab all unsent traps from the host, analysis it and send combined message.</li>
 </ol>
 So, for example, instead of receiving 8 messages you get just 2. And when 10 links flapping between 2 routers — you receive instead 80 mails — just 2! It's fantastic. When I deployed it in our network I was shocked and very satisfied. Monitoring became a much easier and fastest.
 
