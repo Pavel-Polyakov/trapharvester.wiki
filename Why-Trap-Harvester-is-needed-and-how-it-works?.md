@@ -24,4 +24,4 @@ The Trap Harvester is also trap-receiver system. But notifications in it sent by
 </ol>
 So, for example, instead of receiving 8 messages you get just 2. And when 10 links flapping between 2 routers — you receive instead 80 mails — just 2! It's fantastic. When I deployed it in our network I was chocked and very satisfied. Monitoring became a much easier and fastest.
 
-You also can try it, because it's free and easy. Just read the fully installing manual
+You also can try it, because it's free and easy. <a href="https://github.com/Pavel-Polyakov/trapharvester/wiki/Installing-manual">Just read the fully installing manual.</a>
