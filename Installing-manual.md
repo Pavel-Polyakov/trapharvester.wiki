@@ -6,9 +6,11 @@
 $ yum -y install net-snmp net-snmp-utils
 $ yum -y install mysql
 $ yum -y install epel-release
+$ yum -y install rabbitmq-server
 $ yum -y install -y python-pip
 $ pip install sqlalchemy
-$ pip install pymysql</pre>
+$ pip install pymysql
+$ pip install celery</pre>
     </li>
     <li>
       <h2>Configure mySQL</h2>
@@ -113,5 +115,10 @@ TRANSLATE = False
 </ul>
 </li>
 </ul>
+<li>
+<h2> Start processess </h2>
+<pre>$ service rabbitmq-server start
+$ /usr/bin/python /bin/celery -A tasks worker</pre>
+</li>
 </ol>
 
