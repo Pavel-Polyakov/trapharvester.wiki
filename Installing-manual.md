@@ -53,7 +53,6 @@ CELERY_CREATE_DIRS=1
 <li>Create user celery <pre>$ sudo useradd -N -M --system -s /bin/bash celery</pre></li>
 <li>Create group celery <pre>$ sudo groupadd celery</pre></li>
 <li>Add user to the group<pre>$ sudo usermod -g celery celery</pre></li>
-<li>And start the service<pre>$ sudo service celeryd start</pre></li>
 </ul>
 </li>
     <li>
@@ -140,7 +139,10 @@ TRANSLATE = False
 </ul>
 <li>
 <h2> Start processess </h2>
-<pre>$ service rabbitmq-server start
+<pre>$ sudo service rabbitmq-server start
+$ sudo service celeryd start</pre></li></pre>
+Or without service just
+<pre>
 $ /usr/bin/python /bin/celery -A tasks worker</pre>
 </li>
 </ol>
