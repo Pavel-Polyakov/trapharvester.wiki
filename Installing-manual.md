@@ -33,6 +33,30 @@ MariaDB [(none)]> FLUSH PRIVILEGES;</pre>
       </li>
     </ul>
     </li>
+<li>
+<h2>Configure Celery</h2>
+<ul><li>Copy https://github.com/celery/celery/blob/3.1/extra/generic-init.d/celeryd into /etc/init.d/celeryd</li>
+<li>Make it executable <pre>$ chmod +x /etc/init.d/celeryd</pre></li>
+<li>Create /etc/default/celeryd as in example
+<pre>
+CELERYD_NODES="worker"
+CELERY_BIN="/usr/local/bin/celery"
+CELERYD_CHDIR="/path/to/folder/containing/tasks/"
+CELERYD_OPTS="--time-limit=3000 --concurrency=3 -A tasks"
+CELERYD_LOG_FILE="/var/log/celery/%N.log"
+CELERYD_PID_FILE="/var/run/celery/%N.pid"
+CELERYD_USER="celery"
+CELERYD_GROUP="celery"
+CELERY_CREATE_DIRS=1
+</pre>
+</li>
+<li>Create user celery <pre>$ sudo useradd -N -M --system -s /bin/bash celery</pre></li>
+<li>Create group celery <pre>$ sudo groupadd celery</pre></li>
+<li>Add user to the group<pre>$ sudo usermod -g celery celery</pre></li>
+<li>And start the service<pre>$ sudo service celeryd start</pre></li>
+<li></li>
+</ul>
+</li>
     <li>
       <h2>Configure snmptrapd</h2>
       <ul>
