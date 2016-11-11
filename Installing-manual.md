@@ -54,7 +54,6 @@ CELERY_CREATE_DIRS=1
 <li>Create group celery <pre>$ sudo groupadd celery</pre></li>
 <li>Add user to the group<pre>$ sudo usermod -g celery celery</pre></li>
 <li>And start the service<pre>$ sudo service celeryd start</pre></li>
-<li></li>
 </ul>
 </li>
     <li>
